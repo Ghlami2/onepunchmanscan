@@ -1,0 +1,25 @@
+{
+  "name": "OnePunchManScan (private)",
+  "id": "onepunchmanscan_private",
+  "type": "manga",
+  "base_url": "https://onepunchmanscan.com",
+  "language": "fr",
+  "enabled": true,
+  "description": "Extension privée pour usage personnel — OnePunchManScan VF",
+  "manga_url_pattern": "/manga/:mangaSlug/:chapterSlug",
+  "manga_title_selector": "h1.entry-title, h1.post-title, .post-title h1, .manga-title, .wp-manga-title",
+  "manga_image_selector": ".summary_image img, .thumb img, .manga-cover img, .post-thumbnail img, .wp-manga-cover img",
+  "manga_description_selector": ".summary__content, .description, .entry-content, .manga-description, .post-content",
+  "chapter_list_selector": ".listing-chapters_wrap a, .chapter-list a, .chapters a, .chapters li a, .chapters .wp-manga-chapter a, .chapter a",
+  "chapter_link_selector": "a",
+  "chapter_title_selector": ".chapter-title, .wp-manga-chapter a, a .chapter-title, .chap-name, .chapter",
+  "chapter_title_regex": "ONE\\s*PUNCH\\s*MAN\\s*SCAN\\s*(\\d+)\\s*VF",
+  "chapter_date_selector": ".chapter-date, .date, .published, .chapter-time",
+  "page_selector": "article img, .reading-content img, .page-break img, .reader-img img, .wp-manga-chapter-img img, .chapter-content img, .post-body img",
+  "page_image_attribute": "src",
+  "scanlator": "OnePunchManScan",
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36"
+  },
+  "notes": "Si les images ne s'affichent pas, vérifie si le site utilise 'data-src' ou 'data-original' (lazyload) et remplace 'page_image_attribute' par la valeur correcte."
+}
